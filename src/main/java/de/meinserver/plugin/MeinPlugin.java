@@ -402,7 +402,7 @@ public final class MeinPlugin extends JavaPlugin implements Listener, CommandExe
     public void onInventoryClose(InventoryCloseEvent e) {
         if (!(e.getPlayer() instanceof Player)) return;
         TradeSession session = activeTrades.remove(e.getPlayer().getUniqueId());
-        if (session != null {
+        if (session != null) {
             activeTrades.remove(session.p1);
             activeTrades.remove(session.p2);
             Player p1 = Bukkit.getPlayer(session.p1);
