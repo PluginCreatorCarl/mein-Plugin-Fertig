@@ -1,0 +1,70 @@
+name: AllInOnePlugin
+version: 1.0.0
+main: de.meinserver.plugin.MeinPlugin
+api-version: '26.3'
+authors: [VitoMax15, ArcheryVito]
+description: All-in-One Plugin.
+commands:
+  rang:
+    description: Ranksystem
+    permission: allinone.rang
+  sethome:
+    description: Setzt Home
+    permission: allinone.home
+  home:
+    description: Teleportiert zum Home
+    permission: allinone.home
+  claim:
+    description: Claimt Bereich
+    permission: allinone.claim
+  fly:
+    description: Flugmodus
+    permission: allinone.fly
+  vanish:
+    description: Unsichtbar
+    permission: allinone.vanish
+  auszeit:
+    description: Timeout
+    permission: allinone.auszeit
+  gamemode:
+    description: Spielmodus
+    permission: allinone.gamemode
+  invsee:
+    description: Inventar ansehen
+    permission: allinone.invsee
+  ecsee:
+    description: Enderchest ansehen
+    permission: allinone.ecsee
+  tp:
+    description: Teleport
+    permission: allinone.tp
+  tphere:
+    description: Teleport Here
+    permission: allinone.tphere
+  geld:
+    description: Kontostand
+    permission: allinone.geld
+  pay:
+    description: Geld senden
+    permission: allinone.pay
+  teamlog:
+    description: Teamlog
+    permission: allinone.owner
+  trade:
+    description: Handeln
+    permission: allinone.trade
+  belohnung:
+    description: Tägliche Belohnung
+    permission: allinone.belohnung
+  rtp:
+    description: Zufälliger Teleport
+    permission: allinone.rtp
+  befehle:
+    description: Befehlsübersicht nach Kategorien
+    permission: allinone.befehle
+  ränge:
+    description: Ränge Übersicht
+    permission: allinone.ränge
+  lookup:
+    description: Spielerlookup
+    permission: allinone.lookup
